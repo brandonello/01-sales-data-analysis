@@ -1,0 +1,27 @@
+
+# Entorno virtual, dependencias que pueden instalarse nuevamente.
+.venv/
+
+# Archivos temporales de Python.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Variables de entorno y credenciales o contraseñas.
+.env
+.env.*
+!.env.example
+
+# VS Code
+.vscode/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Datos locales
+data/raw/*
+data/processed/*
